@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Via Future</title>
+<meta name="claude:search" content="Página de apresentação e venda da Via Future, de Elton Carvalho: site, posts, vídeos e sistemas feitos com IA para pequenos negócios. Quem entra vê um site real dentro de um celular, mexe num caixa de exemplo, assiste a um vídeo e pede orçamento pelo WhatsApp. Fundo azul-noite, um nó que vira uma linha reta. Também chamada de site da Via Future, landing page, página de vendas.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Site, posts, vídeos e sistema para loja, restaurante, pousada e escritório, feitos por Elton Carvalho com a força da IA. Orçamento pelo WhatsApp, para todo o Brasil.">
+<meta name="theme-color" content="#0B1F33">
+<link rel="canonical" href="https://viafuture.com.br/">
+<link rel="icon" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<!-- Prévia do link no WhatsApp, no Facebook e no Instagram -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Via Future">
+<meta property="og:url" content="https://viafuture.com.br/">
+<meta property="og:title" content="O seu negócio é bom. O resto eu coloco em ordem.">
+<meta property="og:description" content="Posts, vídeos, sites e sistemas com IA. Peça um orçamento no WhatsApp.">
+<meta property="og:image" content="https://viafuture.com.br/img/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<style>
+/* Marca: azul-noite, azul elétrico, azul-claro e branco. Verde, só no WhatsApp. Letra: Sora. */
+@font-face{font-family:Sora;src:url(fonte/sora.woff2) format("woff2");font-weight:100 800;font-display:swap}
+:root{color-scheme:light;--noite:#0B1F33;--azul:#2F6BFF;--claro:#5B93FF;--zap:#25D366;--vx:20px;--rec:48px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#0B1F33;color:#0B1F33;font:400 17px/1.55 Sora,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--claro);outline-offset:3px;border-radius:6px}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+h1,h2{font-weight:700;letter-spacing:-.022em;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(33px,9.2vw,58px)}
+h1 span{display:block}
+h2{position:relative;z-index:1;font-size:clamp(28px,7.5vw,46px)}
+/* A via: uma linha só, do nó lá em cima até o botão do fim */
+.branco{background:#fff;--fio:var(--azul);--chao:#fff}
+.noite{background:var(--noite);color:#fff;--fio:var(--claro);--chao:var(--noite)}
+.azul{background:var(--azul);color:#fff;--fio:#fff;--chao:var(--azul)}
+.miolo{position:relative;max-width:1160px;margin-inline:auto;padding:clamp(56px,8vw,104px) 18px clamp(56px,8vw,104px) var(--rec)}
+.miolo::before{content:"";position:absolute;left:calc(var(--vx) - 2.5px);top:0;bottom:0;width:5px;background:var(--fio)}
+h2::before{content:"";position:absolute;left:calc(var(--vx) - var(--rec) - 13px);top:.5em;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;border:6px solid var(--fio);background:var(--chao)}
+.texto>*+*{margin-top:20px}
+.dois{display:grid;gap:40px}
+/* No celular: a dor, o exemplo funcionando e só então o botão */
+.par{display:grid;gap:34px}
+.zap{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:56px;padding:14px 20px;font-size:clamp(14px,3.95vw,17px);border-radius:17px;background:var(--zap);color:#06251A;font-weight:700;line-height:1.2;text-decoration:none;box-shadow:0 5px 0 #128C4B}
+.zap:active{transform:translateY(3px);box-shadow:0 2px 0 #128C4B}
+.zap svg{width:22px;height:22px;fill:currentColor;flex:none}
+.peso{font-size:15px;opacity:.75;white-space:nowrap}
+.abrir{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
+.nota{font-size:14px;line-height:1.5;font-weight:500}
+@media(min-width:860px){
+ :root{--vx:30px;--rec:92px}
+ body{font-size:18px}
+ .dois{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+ .par{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;gap:36px 72px}
+ .par>.mostra{grid-column:2;grid-row:1/3}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- 1. Abertura -->
+<style>
+.topo{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1160px;margin:auto;padding:16px 20px 0}
+.topo img{width:176px;height:auto}
+.topo a.falar{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border-radius:13px;border:2px solid #2C4A68;font-size:15px;font-weight:600;text-decoration:none}
+.topo a.falar svg{width:18px;height:18px;fill:var(--zap)}
+.heroi .miolo{padding-top:calc(var(--arte,216px) + 10px);padding-bottom:60px}
+.heroi .miolo::before{display:none}
+#fio{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.bilhete{position:absolute;padding:6px 10px;border-radius:5px;background:#fff;color:#0B1F33;font-size:13px;font-weight:600;line-height:1.25;white-space:nowrap;box-shadow:0 3px 0 #061424}
+.heroi .texto{position:relative}
+.heroi .texto>p{max-width:34em}
+.quem{max-width:none!important;display:flex;align-items:center;gap:12px;font-size:16px;line-height:1.4}
+.quem img{width:48px;height:48px;border-radius:50%;flex:none}
+.olho{transform-box:fill-box;transform-origin:center;animation:pisca 5.2s infinite}
+@keyframes pisca{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.12)}}
+@media(min-width:860px){.topo{padding-top:26px}.topo img{width:224px}.heroi .miolo{padding-top:172px;padding-bottom:96px}.heroi .texto{max-width:690px}.bilhete{font-size:16px;padding:9px 14px}}
+</style>
+<header class="noite heroi">
+ <div class="topo">
+  <a href="#topo" aria-label="Elton Carvalho, Via Future"><img src="img/assinatura-escuro.svg" width="676" height="160" alt="Elton Carvalho, Via Future"></a>
+  <a class="falar" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20da%20Via%20Future%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>WhatsApp</a>
+ </div>
+ <div class="miolo" id="topo">
+  <svg id="fio" aria-hidden="true" focusable="false"></svg>
+  <span class="bilhete" id="b1" aria-hidden="true">Não te achei no Google</span>
+  <span class="bilhete" id="b2" aria-hidden="true">Postei e nada</span>
+  <span class="bilhete" id="b3" aria-hidden="true">Cadê o recibo?</span>
+  <div class="texto">
+   <h1><span>O seu negócio é bom.</span> <span>O resto eu coloco em ordem.</span></h1>
+   <p>Site, posts, vídeos e sistema para loja, restaurante, pousada e escritório. Feitos por mim, com a força da IA.</p>
+   <a class="zap" id="zap1" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20da%20Via%20Future%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir orçamento no WhatsApp</a>
+   <p class="quem"><img src="img/elton-rosto.jpg" width="144" height="144" alt="Elton Carvalho">Quem responde sou eu, Elton Carvalho. Atendo o Brasil todo.</p>
+  </div>
+ </div>
+</header>
+
+<main>
+<!-- 2. Site, Google e WhatsApp: o trabalho feito para outra pessoa -->
+<style>
+.fone{width:min(292px,100%);margin-inline:auto;padding:9px;border-radius:42px;background:#0B1F33;box-shadow:0 14px 0 -4px #D5DEEA}
+.tela{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:34px;aspect-ratio:1/2;background:#F7E6BE}
+.tela::-webkit-scrollbar{display:none}
+.tela img{flex:none;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.passar{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:26px}
+.passar button{width:48px;height:48px;border:0;border-radius:14px;background:var(--azul);color:#fff;font:700 20px/1 Sora,sans-serif;cursor:pointer}
+.passar button:disabled{opacity:.35}
+.passar output{width:204px;text-align:center;font-size:15px;font-weight:600;line-height:1.35}
+.fatos{display:grid;gap:14px}
+.fatos div{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:baseline}
+.fatos dt{font-size:25px;font-weight:700;line-height:1.1;letter-spacing:-.02em;color:var(--azul)}
+.fatos dd{font-size:16px;line-height:1.45}
+@media(min-width:860px){.fatos div{grid-template-columns:150px 1fr}.fatos dt{font-size:32px}}
+</style>
+<section class="branco" id="site"><div class="miolo par">
+ <div class="texto">
+  <h2>Procuram o seu negócio e não acham?</h2>
+  <p>Eu faço o site, cadastro no Google e deixo o Instagram, o Facebook e o WhatsApp levando para o mesmo lugar: a sua conversa.</p>
+ </div>
+ <figure class="mostra">
+  <div class="fone"><div class="tela" id="tela" tabindex="0" role="group" aria-label="Quatro telas do site do Cânion do Jatobá">
+   <img src="img/canion-1-capa.jpg" width="600" height="1200" alt="Capa do site, com a foto real da Cachoeira do Jatobá">
+   <img src="img/canion-2-passeios.jpg" width="600" height="1200" loading="lazy" alt="Lista de passeios, cada um com desenho, distância e dificuldade">
+   <img src="img/canion-3-roteiro.jpg" width="600" height="1200" loading="lazy" alt="Monte seu roteiro: dois passeios marcados na lista">
+   <img src="img/canion-4-whatsapp.jpg" width="600" height="1200" loading="lazy" alt="O resumo do roteiro e o botão Enviar no WhatsApp">
+  </div></div>
+  <div class="passar"><button type="button" id="volta" aria-label="Tela anterior">‹</button><output id="qual">A capa, com foto real</output><button type="button" id="vai" aria-label="Próxima tela">›</button></div>
+ </figure>
+ <div class="texto">
+  <p>Este está no ar: Cânion do Jatobá, passeios e pousada em Vila Bela, no Mato Grosso. Abra no seu celular, troque a língua e monte um roteiro.</p>
+  <dl class="fatos">
+   <div><dt>6 dias</dt><dd>da primeira conversa à primeira versão no ar</dd></div>
+   <div><dt>1 dia</dt><dd>depois, o site já aparecia no Google</dd></div>
+   <div><dt>3 línguas</dt><dd>português, inglês e espanhol</dd></div>
+  </dl>
+  <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20do%20C%C3%A2nion%20do%20Jatob%C3%A1%20e%20quero%20um%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero um site assim</a></p>
+  <p><a class="abrir" href="https://caniondojatoba.com.br" target="_blank" rel="noopener">Abrir o site do Cânion do Jatobá</a></p>
+ </div>
+</div></section>
+
+<!-- 3. Posts e vídeos -->
+<style>
+.video{max-width:430px;width:100%;margin-inline:auto}
+.video video{width:100%;height:auto;aspect-ratio:4/5;border-radius:22px;background:#fff;box-shadow:0 12px 0 -3px #1F4FCC}
+.video figcaption{margin-top:24px;font-size:15px;line-height:1.5}
+.palco{position:relative}
+#play{position:absolute;left:50%;top:74%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:10px;min-height:64px;padding:12px 26px 12px 18px;border:0;border-radius:40px;background:#0B1F33;color:#fff;font:700 18px/1 Sora,sans-serif;cursor:pointer;box-shadow:0 6px 0 rgba(11,31,51,.35)}
+#play svg{width:30px;height:30px;fill:#fff}
+.azul p{font-weight:500}
+</style>
+<section class="azul" id="videos"><div class="miolo par">
+ <div class="texto">
+  <h2>Você posta e ninguém para para ver?</h2>
+  <p>Eu escrevo, desenho e edito, com narração e trilha. Você recebe pronto para publicar, com a capa, a legenda e as palavras que o seu cliente digita na busca.</p>
+ </div>
+ <figure class="video mostra">
+  <div class="palco"><video id="filme" playsinline preload="none" poster="img/capa-do-video.jpg" width="1080" height="1350"><source src="video/o-desafio-2.mp4" type="video/mp4"></video>
+  <button type="button" id="play" aria-label="Assistir ao vídeo, 1 minuto e 51 segundos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>Assistir</button></div>
+  <figcaption>Este vídeo é meu: O Desafio, edição 2. Tem menos de dois minutos e fica melhor com som.</figcaption>
+ </figure>
+ <div class="texto">
+  <p>Você não precisa aparecer na câmera nem gravar a sua voz.</p>
+  <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20v%C3%ADdeo%20no%20seu%20site%20e%20quero%20um%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero um vídeo assim</a></p>
+ </div>
+</div></section>
+
+<!-- 4. Sistemas: o trem funcionando -->
+<style>
+.caixa{max-width:460px;width:100%;margin-inline:auto;padding:20px 15px 16px;border-radius:26px;background:#fff;color:#0B1F33}
+.caixa header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.caixa header b{font-size:18px}
+.caixa header span{font-size:14px;font-weight:600;color:#2F4A66}
+#saldo{display:block;margin-top:10px;font-size:42px;font-weight:700;line-height:1.1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.sobrou{font-size:15px;color:#48607A}
+#lanc{list-style:none;margin-top:14px}
+#lanc li{border-top:1px solid #DDE5EE}
+#lanc button{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:8px;align-items:center;width:100%;min-height:50px;padding:8px 2px;border:0;background:none;color:inherit;font:400 15px/1.35 Sora,sans-serif;text-align:left;cursor:pointer}
+#lanc time{font-size:14px;color:#48607A}
+#lanc b{font-size:14.5px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#lanc .sai{color:#B3261E}
+#lanc .entra{color:#0B7A45}
+#lanc small{display:block;font-size:13px;color:#48607A}
+#lanc small.falta{color:#B3261E;font-weight:600}
+#lanc p{padding:0 2px 12px 54px;font-size:14px;line-height:1.5}
+.sugere{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;margin-top:10px;padding:14px;border-radius:18px;background:#E6EEFF;font-size:15px;line-height:1.45}
+.sugere svg{width:38px;height:auto}
+#fala{align-self:center}
+#sim{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#sim:empty{display:none}
+.bt{min-height:46px;padding:8px 10px;border:2px solid #0B1F33;border-radius:13px;background:#0B1F33;color:#fff;font:600 14.5px/1.2 Sora,sans-serif;cursor:pointer}
+.bt.vazado{background:none;color:#0B1F33}
+.bts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.mina{display:grid;gap:28px;margin-top:64px}
+.mina img{width:min(300px,100%);height:auto;border-radius:18px}
+@media(min-width:860px){.mina{grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:center;margin-top:96px}.mina p{max-width:36em}}
+</style>
+<section class="noite" id="sistema"><div class="miolo">
+ <div class="par">
+  <div class="texto">
+   <h2>Não sabe para onde foi o dinheiro hoje?</h2>
+   <p>Eu crio o sistema do jeito que a sua empresa já trabalha: caixa, estoque, pedido, equipe. Abre no celular e mostra quem lançou, quando e por quê.</p>
+  </div>
+  <div class="caixa mostra" id="caixa">
+   <header><b>Caixa de hoje</b><span>Exemplo inventado. Pode mexer.</span></header>
+   <output id="saldo">R$ 555,00</output><span class="sobrou">sobrou até agora</span>
+   <ul id="lanc"></ul>
+   <div class="sugere" aria-live="polite"><svg viewBox="0 0 186 160" aria-hidden="true" fill="none"><path d="M35.95 106.84H21.77M150.4 106.84H164.6" stroke="#0B1F33" stroke-width="9.62"/><path d="M93.16 57.97V37.72L109.87 21.01" stroke="#0B1F33" stroke-width="10.63" stroke-linejoin="round"/><path fill="#0B1F33" fill-rule="evenodd" d="M64.56 56.96H121.77A29.11 29.11 0 0 1 150.89 86.08V127.85A29.11 29.11 0 0 1 121.77 156.96H64.56A29.11 29.11 0 0 1 35.44 127.85V86.08A29.11 29.11 0 0 1 64.56 56.96ZM69.87 77.97H116.46A17.22 17.22 0 0 1 133.67 95.19V118.73A17.22 17.22 0 0 1 116.46 135.95H69.87A17.22 17.22 0 0 1 52.66 118.73V95.19A17.22 17.22 0 0 1 69.87 77.97Z"/><g stroke="#2F6BFF"><circle cx="77.72" cy="106.84" r="10.82" stroke-width="8.23"/><circle cx="108.61" cy="106.84" r="10.82" stroke-width="8.23"/><circle cx="116.96" cy="13.67" r="9.62" stroke-width="8.1"/><circle cx="11.65" cy="106.84" r="8.23" stroke-width="6.84"/><circle cx="174.72" cy="106.84" r="8.23" stroke-width="6.84"/></g></svg><div id="fala"></div><div id="sim"></div></div>
+   <div class="bts"><button type="button" class="bt vazado" id="entrou">Entrou dinheiro</button><button type="button" class="bt vazado" id="saiu">Saiu dinheiro</button></div>
+  </div>
+  <div class="texto">
+   <p>A IA confere e sugere. Quem decide é você.</p>
+   <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Mexi%20no%20exemplo%20do%20caixa%20e%20quero%20um%20sistema%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero um sistema assim</a></p>
+  </div>
+ </div>
+ <div class="mina">
+  <img src="img/post-mina-de-ouro.jpg" width="800" height="1000" loading="lazy" alt="Post da Via Future: A Via Future nasceu numa mina de ouro">
+  <div class="texto">
+   <p>Na mineradora de ouro onde eu trabalhei, eu ouvi quem fazia o trabalho, escrevi a regra de cada área e dirigi a IA para criar o sistema que roda a operação.</p>
+   <p>O sistema da mina é só da mina. O da sua empresa nasce do zero, do seu jeito.</p>
+   <p><a class="abrir" href="pdf/estudo-de-caso-hrm-system.pdf" target="_blank" rel="noopener">Ver o estudo de caso completo</a> <span class="peso">PDF, 13 páginas</span></p>
+  </div>
+ </div>
+</div></section>
+
+<!-- 5. GPS de IA -->
+<style>
+.conversa{max-width:480px;width:100%;margin-inline:auto;display:grid;gap:12px;align-content:start}
+.conversa p{max-width:88%;padding:13px 16px;border-radius:20px;font-size:16px;line-height:1.45}
+.cli{justify-self:start;background:#EEF2F7;border-bottom-left-radius:6px}
+.sem,.com{justify-self:end;border-bottom-right-radius:6px}
+.sem{background:#EEF2F7;color:#48607A}
+.com{background:#0B1F33;color:#fff}
+.conversa h3{margin-top:14px;font-size:15px;font-weight:600;text-align:right}
+.leu{margin-top:8px;padding:16px;border-radius:20px;border:2px solid #0B1F33;font-size:15px;line-height:1.5}
+.leu div{display:grid;grid-template-columns:112px minmax(0,1fr);gap:10px;padding-top:9px}
+.leu dt{font-weight:700}
+</style>
+<section class="branco" id="gps"><div class="miolo par">
+ <div class="texto">
+  <h2>Você tem IA e explica tudo de novo todo dia?</h2>
+  <p>Eu escrevo num lugar só o que a sua empresa sabe: os clientes, as regras da casa e o porquê de cada regra. A IA que você já usa lê isso antes de responder. Eu chamo isso de GPS de IA.</p>
+ </div>
+ <div class="conversa mostra">
+  <p class="cli">Oi, vocês abrem no sábado?</p>
+  <h3>A IA sem o GPS</h3>
+  <p class="sem">Olá. Agradecemos o seu contato. Claro. Aqui está uma resposta simpática para o cliente:</p>
+  <h3>A mesma IA, com o GPS</h3>
+  <p class="com">Abrimos sábado, das 8 ao meio-dia. A sua encomenda chegou ontem, dona Marta. Quer que eu deixe separada?</p>
+  <dl class="leu"><b>O que ela leu antes de responder</b>
+   <div><dt>Histórico</dt><dd>Dona Marta encomendou na terça, e a encomenda chegou ontem.</dd></div>
+   <div><dt>Regra da casa</dt><dd>Sábado, das 8 ao meio-dia.</dd></div>
+   <div><dt>O porquê</dt><dd>Encomenda separada não faz o cliente esperar.</dd></div>
+  </dl>
+  <span class="nota">Exemplo inventado.</span>
+ </div>
+ <div class="texto">
+  <p>Trocou de IA? A memória fica com você.</p>
+  <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Quero%20saber%20do%20GPS%20de%20IA%20para%20a%20minha%20empresa." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero um GPS de IA</a></p>
+ </div>
+</div></section>
+
+<!-- 5b. Antes do site e do post -->
+<style>
+.extras{list-style:none;display:grid;gap:16px;max-width:40em}
+.texto>.extras{margin-top:30px}
+#comeco .miolo>p{max-width:40em}
+.extras li{position:relative}
+.extras li::before{content:"";position:absolute;left:calc(var(--vx) - var(--rec) - 6px);top:.5em;width:12px;height:12px;border-radius:50%;background:var(--fio)}
+.extras b{font-weight:700}
+@media(min-width:860px){.extras{grid-template-columns:1fr 1fr;gap:20px 72px;max-width:none}.extras li:nth-child(even)::before{display:none}}
+</style>
+<section class="azul" id="comeco"><div class="miolo texto">
+ <h2>Não sabe nem por onde começar?</h2>
+ <p>Muita gente não sabe a quem pedir, ou já pagou alguém e ficou na mão. Pode pedir para mim: eu cuido também do que vem antes do site e do post.</p>
+ <ul class="extras">
+  <li><b>Logo.</b> A marca que o cliente reconhece de longe.</li>
+  <li><b>Slogan.</b> A frase curta que diz o que você faz.</li>
+  <li><b>Identidade visual.</b> As cores e as letras da casa, da fachada ao post.</li>
+  <li><b>Google Maps.</b> O seu negócio no mapa, com endereço, horário e fotos certos. Cadastro com problema também.</li>
+  <li><b>Consultoria.</b> Eu olho o seu negócio e digo o que fazer primeiro.</li>
+ </ul>
+ <p>Com um preço que cabe no seu bolso, combinado por escrito antes de começar.</p>
+ <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20no%20site%20que%20voc%C3%AA%20faz%20logo%2C%20Google%20Maps%20e%20consultoria.%20Quero%20ajuda%20com%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero ajuda para começar</a></p>
+</div></section>
+
+<!-- 6. Como a gente faz -->
+<style>
+.passos{list-style:none;display:grid;gap:34px;margin-top:40px}
+.passos li{position:relative;max-width:40em}
+.passos li::before{content:"";position:absolute;left:calc(var(--vx) - var(--rec) - 8px);top:.35em;width:16px;height:16px;border-radius:50%;background:var(--fio)}
+.passos h3{font-size:21px;font-weight:700;line-height:1.25;letter-spacing:-.01em}
+.passos p{margin-top:6px}
+@media(min-width:860px){.passos{grid-template-columns:1fr 1fr;gap:44px 72px}.passos li:nth-child(even)::before{display:none}.passos h3{font-size:24px}}
+</style>
+<section class="branco" id="como"><div class="miolo">
+ <h2>Como eu trabalho</h2>
+ <ol class="passos">
+  <li><h3>Você conta onde aperta</h3><p>Por mensagem ou por áudio, do seu jeito.</p></li>
+  <li><h3>Eu pergunto até achar o porquê</h3><p>Na mineradora, me pediram a foto de cada peça no sistema. Perguntando, apareceu o problema: duas peças com o mesmo nome, e o risco de entregar a errada.</p></li>
+  <li><h3>Você vê o começo antes do resto</h3><p>Corrige, aprova, e só então eu sigo.</p></li>
+  <li><h3>Fica tudo no seu nome</h3><p>O endereço do site, as contas e as senhas são da sua empresa.</p></li>
+ </ol>
+</div></section>
+
+<!-- 7. Quem faz -->
+<style>
+.foto{width:100%;max-width:520px;height:auto;margin-inline:auto;border-radius:26px}
+</style>
+<section class="noite" id="elton"><div class="miolo dois">
+ <div class="texto">
+  <h2>Eu sou o Elton Carvalho</h2>
+  <p>Fundei uma empresa nos Estados Unidos e cheguei a 16 pessoas na equipe. Em comunicação visual, no Pará, eu levava o projeto pronto para o cliente ver antes de falar em preço. Na mineradora, criei o sistema que roda a operação.</p>
+  <p>Trabalho de onde eu estiver, pelo celular, e você fala direto comigo, sem intermediário.</p>
+  <p>Eu dirijo a IA, confiro o que ela faz e respondo pelo que entrego.</p>
+ </div>
+ <img class="foto" src="img/elton.jpg" width="1000" height="1000" loading="lazy" alt="Elton Carvalho, sorrindo, de camisa polo preta">
+</div></section>
+
+<!-- 8. Perguntas -->
+<style>
+details{max-width:46em;border-top:2px solid #DDE5EE}
+details:last-of-type{border-bottom:2px solid #DDE5EE}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;padding:14px 0;font-size:18px;font-weight:600;line-height:1.35;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font-size:30px;font-weight:600;line-height:1;color:var(--azul)}
+details[open] summary::after{content:"–"}
+details p{padding:0 32px 20px 0}
+</style>
+<section class="branco" id="perguntas"><div class="miolo texto">
+ <h2>Antes de chamar</h2>
+ <div style="margin-top:32px">
+ <details open><summary>Quanto custa?</summary><p>Um preço que cabe no seu bolso. O valor depende do que o seu negócio precisa: eu olho o seu caso e mando por escrito no WhatsApp, antes de começar. Pedir não custa nada.</p></details>
+ <details><summary>Em quanto tempo fica pronto?</summary><p>Depende do tamanho. A primeira versão do site do Cânion do Jatobá foi ao ar em seis dias. O prazo do seu vai junto com o orçamento.</p></details>
+ <details><summary>Já tenho site e Instagram. Serve para mim?</summary><p>Serve. Eu começo pelo que você já tem, arrumo o que está solto e faço só o que falta.</p></details>
+ <details><summary>E depois de pronto, quem cuida?</summary><p>Você escolhe: eu continuo cuidando, do jeito combinado por escrito no orçamento, ou entrego tudo e você segue sozinho. O site, as contas e as senhas já ficam no seu nome.</p></details>
+ <details><summary>Preciso entender de IA?</summary><p>Não. Você entende do seu negócio, e eu cuido da IA.</p></details>
+ <details><summary>E se a IA errar?</summary><p>Ela erra, como gente erra. Por isso nada sai sem eu conferir e sem você aprovar. No sistema, ela prepara e sugere. Quem decide é você.</p></details>
+ </div>
+</div></section>
+</main>
+
+<!-- 9. Chegada: a linha termina no botão -->
+<style>
+.fim .miolo::before{display:none}
+.fim .miolo{overflow:hidden}
+.chegada{position:relative;display:inline-block}
+.chegada::before{content:"";position:absolute;left:calc(var(--vx) - var(--rec) - 2.5px);bottom:calc(50% - 2.5px);width:calc(var(--rec) - var(--vx) + 12px);height:900px;border:solid #fff;border-width:0 0 5px 5px;border-bottom-left-radius:16px}
+.chegada .zap{position:relative;min-height:60px}
+.rodape{background:#071626;color:#DCE6F1;font-size:15px;line-height:1.6}
+.rodape>div{max-width:1160px;margin:auto;padding:48px 20px 120px;display:grid;gap:28px}
+.rodape img{width:230px;height:auto}
+.rodape ul{list-style:none;display:grid;gap:4px}
+.rodape li a{display:inline-flex;align-items:center;gap:10px;min-height:44px;color:#fff;font-weight:600;text-decoration:none}
+.rodape li svg{width:20px;height:20px;fill:currentColor}
+.rodape p{max-width:34em}
+.rodape .quer{margin-top:30px;font-size:clamp(28px,7vw,38px);font-weight:700;line-height:1.08;letter-spacing:-.022em;color:#fff}
+.rodape .quer+p{margin-top:10px}
+@media(min-width:860px){.rodape>div{grid-template-columns:1fr 1fr;padding-bottom:64px}.rodape img{width:280px}}
+.fixo{position:fixed;z-index:5;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateY(140%);visibility:hidden;transition:transform .25s,visibility .25s}
+.fixo.sim{transform:none;visibility:visible}
+@media(min-width:860px){.fixo{display:none}}
+</style>
+<section class="azul fim" id="fim"><div class="miolo texto">
+ <h2 style="max-width:17em">Todo dia alguém procura o que você vende. A casa precisa estar em ordem quando essa pessoa chegar.</h2>
+ <p class="chegada" style="margin-top:36px"><a class="zap" id="zap2" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Li%20a%20sua%20p%C3%A1gina%20at%C3%A9%20o%20fim%20e%20quero%20conversar%20sobre%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir orçamento no WhatsApp</a></p>
+</div></section>
+
+<footer class="rodape"><div>
+ <div class="texto">
+  <img src="img/assinatura-escuro.svg" width="676" height="160" loading="lazy" alt="Elton Carvalho, Via Future">
+  <p>Colocando ordem na casa com IA.</p>
+  <p class="quer">Quer um site assim?</p>
+  <p>Esta página fui eu que fiz. A próxima pode ser a sua.</p>
+  <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20da%20Via%20Future%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero um site assim</a></p>
+  <p id="mande" hidden><a class="abrir" href="https://wa.me/?text=Lembrei%20do%20seu%20neg%C3%B3cio%20quando%20vi%20este%20site%3A%20https%3A//viafuture.com.br" target="_blank" rel="noopener">Mandar este site para alguém</a></p>
+ </div>
+ <ul>
+  <li><a href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20da%20Via%20Future%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>(91) 98537-2956</a></li>
+  <li><a href="https://www.instagram.com/viafuture.ia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>@viafuture.ia</a></li>
+  <li><a href="https://www.linkedin.com/in/eltoncarvalho-dev" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Elton Carvalho no LinkedIn</a></li>
+ </ul>
+ <p class="nota">Este site não pede cadastro e não usa cookies. O que você me contar no WhatsApp eu uso só para atender você.</p>
+</div></footer>
+<a class="zap fixo" id="fixo" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20da%20Via%20Future%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir orçamento no WhatsApp</a>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+/* O desenho da abertura: o nó entra no robô e sai uma linha só, que desce a página */
+const casa = $('topo'), fio = $('fio');
+const robo = (x, y, k) => `<g transform="translate(${x - 93.2 * k} ${y - 106.84 * k}) scale(${k})" fill="none">
+ <path d="M35.95 106.84H21.77M150.4 106.84H164.6" stroke="#F4F7FB" stroke-width="9.62"/>
+ <path d="M93.16 57.97V37.72L109.87 21.01" stroke="#F4F7FB" stroke-width="10.63" stroke-linejoin="round"/>
+ <path fill="#F4F7FB" fill-rule="evenodd" d="M64.56 56.96H121.77A29.11 29.11 0 0 1 150.89 86.08V127.85A29.11 29.11 0 0 1 121.77 156.96H64.56A29.11 29.11 0 0 1 35.44 127.85V86.08A29.11 29.11 0 0 1 64.56 56.96ZM69.87 77.97H116.46A17.22 17.22 0 0 1 133.67 95.19V118.73A17.22 17.22 0 0 1 116.46 135.95H69.87A17.22 17.22 0 0 1 52.66 118.73V95.19A17.22 17.22 0 0 1 69.87 77.97Z"/>
+ <g stroke="#5B93FF"><circle class="olho" cx="77.72" cy="106.84" r="10.82" stroke-width="8.23"/><circle class="olho" cx="108.61" cy="106.84" r="10.82" stroke-width="8.23"/>
+ <circle cx="116.96" cy="13.67" r="9.62" stroke-width="8.1"/><circle cx="11.65" cy="106.84" r="8.23" stroke-width="6.84" fill="#0B1F33"/><circle cx="174.72" cy="106.84" r="8.23" stroke-width="6.84" fill="#0B1F33"/></g></g>`;
+
+function desenha() {
+  const W = casa.clientWidth, H = casa.clientHeight, largo = innerWidth >= 860;
+  const f = largo ? 1 : Math.min(1.45, Math.max(1, W / 390));
+  if (!largo) casa.style.setProperty('--arte', 216 * f + 'px');
+  const vx = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--vx'));
+  const k = largo ? 1.02 : .62 * f, y = largo ? 104 : 128 * f;
+  const rx = largo ? W * .57 : vx + 106 * f;
+  const nx = largo ? W * .82 : W - 92 * f, ny = largo ? 330 : 112 * f, R = largo ? 186 : 92 * f;
+  const e = largo ? 7 : 5, sai = rx + 81.5 * k, esq = rx - 81.5 * k;
+  /* o nó: um fio só, dando voltas */
+  const p = [], N = 236, t0 = .9, t1 = Math.PI * (largo ? 12.96 : 12.82);
+  for (let i = 0; i <= N; i++) {
+    const t = t0 + (t1 - t0) * i / N;
+    p.push([nx + R * (.22 * Math.cos(.37 * t) + (.6 + .16 * Math.sin(.71 * t)) * Math.cos(t)), ny + R * (.2 * Math.sin(.53 * t) + (.6 + .16 * Math.cos(.83 * t)) * Math.sin(t))]);
+  }
+  const c = i => p[Math.max(0, Math.min(N, i))];
+  let s = '';
+  for (let i = 0; i < N; i += 4) {
+    let d = `M${c(i)[0].toFixed(1)} ${c(i)[1].toFixed(1)}`;
+    for (let j = i; j < Math.min(N, i + 4); j++) {
+      const a = c(j - 1), b = c(j), g = c(j + 1), h = c(j + 2);
+      d += `C${[b[0] + (g[0] - a[0]) / 6, b[1] + (g[1] - a[1]) / 6, g[0] - (h[0] - b[0]) / 6, g[1] - (h[1] - b[1]) / 6, g[0], g[1]].map(v => v.toFixed(1)).join(' ')}`;
+    }
+    s += `<path d="${d}" stroke="#0B1F33" stroke-width="${e * 2.2}"/><path d="${d}" stroke="#5B93FF" stroke-width="${e}" stroke-linecap="round"/>`;
+  }
+  const u = p[N], a = p[N - 1], g = largo ? 9 : 4, dx = (u[0] - a[0]) * g, dy = (u[1] - a[1]) * g;
+  const entra = `M${u[0]} ${u[1]}C${u[0] + dx} ${u[1] + dy} ${sai + (largo ? 120 : 34 * f)} ${y} ${sai} ${y}`;
+  const via = `M${esq} ${y}H${vx + 18}L${vx} ${y + 18}V${H}`;
+  s += `<path d="${entra}" stroke="#0B1F33" stroke-width="${e * 2.5}"/><path d="${entra}" stroke="#5B93FF" stroke-width="${e}" stroke-linecap="round"/>`;
+  s += `<path id="via" d="${via}" stroke="#5B93FF" stroke-width="5" stroke-linejoin="round"/>`;
+  if (!calmo) s += `<circle r="6" fill="#fff"><animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;.5;1" calcMode="linear" path="${via}"/></circle>`;
+  fio.innerHTML = `<g fill="none">${s}</g>` + robo(rx, y, k);
+  const poe = (id, x, t, g) => { const b = $(id).style; b.left = x + 'px'; b.top = t + 'px'; b.transform = `translate(-50%,-50%) rotate(${g}deg)`; };
+  if (largo) { poe('b1', nx - R * .34, ny - R * .5, -5); poe('b2', nx + R * .5, ny + R * .06, 6); poe('b3', nx - R * .2, ny + R * .62, -3); }
+  else { poe('b1', nx - 6 * f, 50 * f, -3); poe('b2', nx + 32 * f, 110 * f, 5); poe('b3', nx - 14 * f, 170 * f, -4); }
+}
+desenha();
+new ResizeObserver(desenha).observe(casa);
+document.fonts?.ready.then(desenha);
+
+/* As telas do Cânion dentro do celular */
+const tela = $('tela'), nomes = ['A capa, com foto real', 'Cada passeio com a sua página', 'O turista monta o roteiro', 'E manda pronto no WhatsApp'];
+const qualTela = () => Math.round(tela.scrollLeft / tela.clientWidth);
+const mostra = () => { const i = qualTela(); $('qual').textContent = nomes[i]; $('volta').disabled = i === 0; $('vai').disabled = i === 3; };
+const passa = d => tela.scrollTo({ left: (qualTela() + d) * tela.clientWidth, behavior: calmo ? 'auto' : 'smooth' });
+tela.addEventListener('scroll', mostra, { passive: true });
+$('vai').onclick = () => passa(1); $('volta').onclick = () => passa(-1);
+tela.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); passa(e.key === 'ArrowRight' ? 1 : -1); } });
+mostra();
+
+/* O vídeo: um botão grande no lugar do play pequeno */
+const filme = $('filme');
+$('play').onclick = () => { $('play').hidden = true; filme.controls = true; filme.play().catch(() => {}); };
+filme.addEventListener('play', () => { $('play').hidden = true; filme.controls = true; });
+
+/* O caixa de exemplo: tudo inventado, nada sai do aparelho */
+const real = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+const lanc = [
+  { h: '7h40', q: 'Ana', o: 'Venda no balcão', v: 320, d: 'Ana lançou às 7h40. Três clientes, tudo no dinheiro.' },
+  { h: '9h15', q: 'João', o: 'Diesel da entrega', v: -180, r: 'recibo guardado', d: 'João lançou às 9h15. Entrega no sítio, ida e volta. A foto do recibo está guardada.' },
+  { h: '11h02', q: 'Ana', o: 'Venda no Pix', v: 540, d: 'Ana lançou às 11h02. O Pix foi conferido com o banco.' },
+  { h: '14h30', q: 'Rita', o: 'Gás da cozinha', v: -125, r: '', d: 'Rita lançou às 14h30. O botijão acabou antes do jantar. Falta a foto do recibo.' }
+];
+const novos = { e: [['Venda no balcão', 85], ['Encomenda, sinal', 150], ['Venda no Pix', 62]], s: [['Troco do fornecedor', -40], ['Material de limpeza', -58], ['Frete', -35]] };
+let aberto = -1, conta = { e: 0, s: 0 };
+const agora = () => { const d = new Date(); return d.getHours() + 'h' + String(d.getMinutes()).padStart(2, '0'); };
+function pinta(fala) {
+  $('saldo').textContent = real(lanc.reduce((t, l) => t + l.v, 0));
+  $('lanc').innerHTML = lanc.map((l, i) => `<li><button type="button" data-i="${i}" aria-expanded="${i === aberto}"><time>${l.h}</time><span>${l.o}<small${l.r === '' ? ' class="falta"' : ''}>${l.q}${l.r === '' ? ', sem recibo' : l.r ? ', ' + l.r : ''}</small></span><b class="${l.v < 0 ? 'sai' : 'entra'}">${l.v < 0 ? '−' : '+'} ${real(Math.abs(l.v))}</b></button>${i === aberto ? `<p>${l.d}</p>` : ''}</li>`).join('');
+  const i = lanc.findIndex(l => l.r === '');
+  $('sim').innerHTML = '';
+  if (fala || i < 0) { $('fala').textContent = fala || 'Tudo com recibo. O caixa de hoje pode fechar.'; return; }
+  const l = lanc[i], meu = l.q === 'você';
+  $('fala').textContent = meu ? `“${l.o}” está sem recibo. Quer guardar a foto agora?` : 'O gás está sem recibo. Quer que eu peça para a Rita?';
+  $('sim').innerHTML = `<button type="button" class="bt" data-sim="${i}">${meu ? 'Guardar' : 'Pode pedir'}</button><button type="button" class="bt vazado" data-nao="1">Agora não</button>`;
+}
+$('lanc').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i; aberto = aberto === i ? -1 : i; pinta(); $('lanc').querySelector(`[data-i="${i}"]`).focus({ preventScroll: true }); };
+$('sim').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.nao) return pinta('Combinado. O gasto fica marcado, e eu lembro você no fim do dia.');
+  const l = lanc[+b.dataset.sim], meu = l.q === 'você';
+  l.r = meu ? 'recibo guardado' : 'recibo pedido'; l.d = meu ? l.d.replace('Falta a foto do recibo.', 'A foto do recibo está guardada.') : 'Rita lançou às 14h30. O botijão acabou antes do jantar. O recibo foi pedido às ' + agora() + '.';
+  pinta(meu ? 'Guardado. Se alguém perguntar, está tudo aqui.' : 'Pedi para a Rita às ' + agora() + '. Quando a foto chegar, eu aviso você.');
+};
+const lanca = t => {
+  const [o, v] = novos[t][conta[t]++]; const h = agora();
+  lanc.push({ h, q: 'você', o, v, r: v < 0 ? '' : undefined, d: `Você lançou às ${h}.${v < 0 ? ' Falta a foto do recibo.' : ''}` });
+  aberto = -1; $(t === 'e' ? 'entrou' : 'saiu').disabled = conta[t] >= novos[t].length; pinta();
+};
+$('entrou').onclick = () => lanca('e'); $('saiu').onclick = () => lanca('s');
+pinta();
+
+/* O convite para mandar a alguém só aparece quando o site estiver no endereço próprio */
+if (/(^|\.)viafuture\.com\.br$/.test(location.hostname)) $('mande').hidden = false;
+
+/* O botão que acompanha no celular: some quando o outro botão já está na tela */
+const perto = new Set(), olha = new IntersectionObserver(l => { l.forEach(e => e.isIntersecting ? perto.add(e.target) : perto.delete(e.target)); $('fixo').classList.toggle('sim', !perto.size && scrollY > 300); });
+document.querySelectorAll('.zap:not(.fixo)').forEach(e => olha.observe(e));
+}
+</script>
+</body>
+</html>
