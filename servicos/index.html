@@ -51,7 +51,7 @@ h2{font-size:clamp(25px,6.8vw,40px)}
 .linha-corr{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;padding-bottom:16px;border-bottom:2px solid var(--linha);font-size:15px;color:var(--suave)}
 .chip{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:4px 14px 4px 10px;border-radius:30px;border:2px solid var(--zap);background:#E4F8EC;color:#06251A;font-weight:700;font-size:15px}
 .chip svg{width:16px;height:16px;fill:#128C4B}
-.corr-cab{margin-top:22px}
+.corr-cab{margin-top:22px;scroll-margin-top:84px}
 .dica{display:block;width:100%;font-family:inherit;text-align:left;cursor:pointer;margin-top:18px;padding:12px 14px;border-radius:12px;background:#E4F8EC;border:2px solid var(--zap);color:#06251A;font-size:16px;line-height:1.45}
 .dica b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#0B6B3A}
 .dica u{display:block;margin-top:6px;font-weight:700;color:#0B6B3A;text-underline-offset:4px}
@@ -162,7 +162,7 @@ dialog[open]{align-items:flex-end;justify-content:center}
 <main>
 <section class="branco" id="corredor"><div class="miolo" style="padding-top:28px">
  <div class="linha-corr"><span class="chip"><svg viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="5"/></svg>WhatsApp</span><span>Os outros corredores (Instagram, Google, site, marca e mais) entram um por vez.</span></div>
- <div class="corr-cab">
+ <div class="corr-cab" id="whatsapp">
   <p class="eyebrow">Corredor 1 · WhatsApp</p>
   <h2>A cara do seu negócio no WhatsApp</h2>
   <p class="dicas-sub">É o que o cliente vê quando chega para falar com você.</p>
