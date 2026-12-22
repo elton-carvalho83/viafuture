@@ -59,6 +59,27 @@ h2{font-size:clamp(25px,6.8vw,40px)}
 .bonus{margin-top:12px;padding:12px 14px;border-radius:12px;background:#FFF4CC;border:2px solid #E8C547;color:#4A3800;font-size:16px;line-height:1.45}
 .bonus b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
 .corpo .bonus{margin-top:16px;font-size:15px}
+.nocarr{display:flex;align-items:center;gap:8px;margin-top:20px;font-size:16px;font-weight:700;color:#0B6B3A}
+.nocarr .ok{flex:none;width:16px;height:16px}
+.nocarr+.quero{margin-top:10px}
+.corpo .link{display:block;width:100%;min-height:48px;margin-top:8px;border:0;background:none;color:var(--suave);font:600 15px/1.2 Sora,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.carr-l{list-style:none;margin-top:16px;display:grid;gap:10px}
+.carr-l li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:12px 14px;border:2px solid var(--linha);border-radius:14px;background:var(--papel)}
+.carr-l b{font-size:16px;line-height:1.3}
+.carr-l .v{font-size:16px;font-weight:700;color:var(--azul-fundo);white-space:nowrap}
+.carr-l .tira{grid-column:1/-1;justify-self:start;min-height:44px;padding:0 8px 0 0;border:0;background:none;color:var(--suave);font:600 15px/1.2 Sora,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.carr-l .brinde{background:#FFF4CC;border-color:#E8C547;color:#4A3800}
+.carr-l .brinde .v{color:#4A3800}
+.bonus .mais{display:grid;gap:8px;margin-top:10px}
+.bonus .mais button{min-height:48px;padding:8px 12px;border-radius:12px;border:2px solid #8A6D00;background:#fff;color:#4A3800;font:700 15px/1.3 Sora,sans-serif;text-align:left;cursor:pointer}
+.conta{margin-top:18px;display:grid;gap:6px}
+.conta div{display:flex;justify-content:space-between;gap:12px;font-size:16px;line-height:1.4}
+.conta .menos{color:#0B6B3A;font-weight:600}
+.conta .tot{margin-top:6px;padding-top:12px;border-top:2px solid var(--linha);font-size:21px;font-weight:700}
+.corpo .fecha{display:flex;width:100%;margin-top:18px}
+.corpo .nota{margin-top:14px;font-size:14px;line-height:1.45;color:var(--suave);text-align:center}
+.vercarr{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:52px;padding:8px 14px;border-radius:15px;border:0;background:#fff;color:var(--noite);font:700 15px/1.2 Sora,sans-serif;cursor:pointer}
+.vercarr svg{flex:none;width:20px;height:20px}
 .dicas-sub{margin-top:4px;font-size:15px;color:var(--suave)}
 .corpo .passos{margin-top:12px;padding-left:22px;display:grid;gap:10px}
 .corpo .junto{margin-top:14px;padding:10px 12px;border-radius:12px;background:var(--papel)}
@@ -109,8 +130,6 @@ dialog[open]{align-items:flex-end;justify-content:center}
 .aviso{margin-top:16px;padding:12px 14px;border-radius:12px;background:#FFF4CC;border:2px solid #E8C547;color:#4A3800;font-size:15px}
 .quero{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;margin-top:20px;border-radius:15px;border:2px solid var(--noite);background:var(--noite);color:#fff;font:700 16px/1.2 Sora,sans-serif;cursor:pointer}
 .quero .ok{display:none;width:14px;height:14px}
-.quero[aria-pressed=true]{background:var(--azul-fundo);border-color:var(--azul-fundo)}
-.quero[aria-pressed=true] .ok{display:block}
 .ver{list-style:none;margin-top:8px;display:grid;gap:8px}
 .ver button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:52px;padding:8px 14px;border:2px solid var(--linha);border-radius:14px;background:var(--papel);color:inherit;font:600 15px/1.3 Sora,sans-serif;text-align:left;cursor:pointer}
 .ver small{flex:none;font-size:14px;font-weight:600;color:var(--suave)}
@@ -158,8 +177,8 @@ dialog[open]{align-items:flex-end;justify-content:center}
 <header class="noite">
  <div class="miolo abertura">
   <h1>Escolha o que o seu negócio precisa</h1>
-  <p>O seu WhatsApp com cara de negócio de verdade. Escolha um serviço ou leve o pacote completo, e me chama no WhatsApp.</p>
-  <p class="conversa">A primeira conversa é de graça: nela eu entendo o seu negócio e digo quanto vai ser.</p>
+  <p>O seu WhatsApp com cara de negócio de verdade. Escolha, coloque no carrinho e feche o pedido pelo WhatsApp.</p>
+  <p class="conversa">A primeira conversa é de graça: nela eu entendo o seu negócio.</p>
  </div>
 </header>
 
@@ -198,7 +217,7 @@ dialog[open]{align-items:flex-end;justify-content:center}
 
 <section class="noite" id="pedir"><div class="miolo">
  <h2>Como pedir</h2>
- <ul class="pedir"><li><h3>Dá para fazer sozinho?</h3><p>Dá. Leva tempo, e é fácil errar, como deixar a mensagem de fora do horário ligada o dia todo. Eu faço com a força da IA e confiro no seu celular, com você.</p></li><li><h3>O que eu preciso de você</h3><p>O celular na mão, com o número do negócio.</p></li><li><h3>Como pedir</h3><p>Toque em Pedir pelo WhatsApp. A mensagem já vai escrita. A primeira conversa é de graça: nela eu entendo o seu negócio e digo o que preciso de você e quanto vai ser.</p></li></ul>
+ <ul class="pedir"><li><h3>Dá para fazer sozinho?</h3><p>Dá. Leva tempo, e é fácil errar, como deixar a mensagem de fora do horário ligada o dia todo. Eu faço com a força da IA e confiro no seu celular, com você.</p></li><li><h3>O que eu preciso de você</h3><p>O celular na mão, com o número do negócio.</p></li><li><h3>Como pedir</h3><p>Coloque no carrinho o que você quer e toque em Fechar o pedido pelo WhatsApp. A mensagem já vai escrita. A primeira conversa é de graça: nela eu entendo o seu negócio e digo o que preciso de você.</p></li></ul>
 </div></section>
 </main>
 
@@ -218,9 +237,9 @@ dialog[open]{align-items:flex-end;justify-content:center}
  </div>
 </dialog>
 
-<div class="barra" id="barra" role="region" aria-label="Seu pedido">
+<div class="barra" id="barra" role="region" aria-label="Seu carrinho">
  <div class="info" aria-live="polite"><b id="qtd"></b><div id="faixa"></div></div>
- <a class="zap" id="pedir-zap" href="#" target="_blank" rel="noopener" aria-label="Pedir pelo WhatsApp. Abre o WhatsApp com o seu pedido."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Pedir pelo WhatsApp</a>
+ <button type="button" class="vercarr" id="ver-carr"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 10.5h10.2L20 7H6.5"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg>Ver carrinho</button>
 </div>
 
 <script type="application/json" id="dados">{"itens": [{"cod": "WA-14", "titulo": "A logo do seu negócio", "simples": "A marca do seu negócio, pronta para a foto do perfil.", "muda": "O cliente reconhece você de primeira, em qualquer lugar.", "junto": "", "art": "<svg class=\"tel\" viewBox=\"0 0 120 240\" role=\"img\" aria-label=\"A sua logo na foto do perfil do WhatsApp.\"><defs><clipPath id=\"c14-@@\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"232\" rx=\"14\"/></clipPath></defs><rect width=\"120\" height=\"240\" rx=\"18\" fill=\"#0B1F33\"/><rect x=\"4\" y=\"4\" width=\"112\" height=\"232\" rx=\"14\" fill=\"#fff\"/><g clip-path=\"url(#c14-@@)\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"34\" fill=\"#128C4B\"/><path d=\"M20 20l-5 4 5 4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"28\" y=\"28\" font-size=\"7.5\" font-weight=\"700\" fill=\"#fff\">Dados do negócio</text><circle cx=\"60\" cy=\"92\" r=\"38\" fill=\"#0B1F33\"/><circle cx=\"60\" cy=\"92\" r=\"33\" fill=\"none\" stroke=\"#5B93FF\" stroke-width=\"1.5\"/><path d=\"M44 104V86l16-12 16 12v18z\" fill=\"#2F6BFF\"/><rect x=\"55\" y=\"92\" width=\"10\" height=\"12\" rx=\"1.5\" fill=\"#fff\"/><text x=\"60\" y=\"152\" font-size=\"11\" font-weight=\"700\" fill=\"#0B1F33\" text-anchor=\"middle\">Sua loja</text><text x=\"60\" y=\"164\" font-size=\"6.2\" font-weight=\"400\" fill=\"#48607A\" text-anchor=\"middle\">Loja de roupas</text><rect x=\"38\" y=\"172\" width=\"44\" height=\"12\" rx=\"6\" fill=\"#DDF5E7\"/><text x=\"60\" y=\"180.3\" font-size=\"5.4\" font-weight=\"600\" fill=\"#0B6B3A\" text-anchor=\"middle\">Aberto agora</text><rect x=\"12\" y=\"206\" width=\"96\" height=\"22\" rx=\"11\" fill=\"#128C4B\"/><text x=\"60\" y=\"220\" font-size=\"6.4\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">Enviar mensagem</text></g><rect x=\"45\" y=\"8\" width=\"30\" height=\"5\" rx=\"2.5\" fill=\"#0B1F33\"/></svg>", "preco": "R$ 150", "bonus": false}, {"cod": "WA-12", "titulo": "A capa do seu perfil", "simples": "A imagem grande no alto do seu perfil, feita com a sua marca.", "muda": "O cliente bate o olho e já sabe o que você vende.", "junto": "", "art": "<svg class=\"tel\" viewBox=\"0 0 120 240\" role=\"img\" aria-label=\"A capa com a sua marca, no alto do perfil do seu negócio.\"><defs><clipPath id=\"c12-@@\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"232\" rx=\"14\"/></clipPath></defs><rect width=\"120\" height=\"240\" rx=\"18\" fill=\"#0B1F33\"/><rect x=\"4\" y=\"4\" width=\"112\" height=\"232\" rx=\"14\" fill=\"#fff\"/><g clip-path=\"url(#c12-@@)\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"78\" fill=\"#1F4FCC\"/><circle cx=\"100\" cy=\"22\" r=\"26\" fill=\"#2F6BFF\"/><circle cx=\"18\" cy=\"80\" r=\"20\" fill=\"#5B93FF\" opacity=\".5\"/><text x=\"60\" y=\"44\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">Sua loja</text><text x=\"60\" y=\"56\" font-size=\"5.8\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\">Roupas para a família toda</text><circle cx=\"28\" cy=\"84\" r=\"17\" fill=\"#fff\"/><circle cx=\"28\" cy=\"84\" r=\"14\" fill=\"#E6EEFF\"/><path d=\"M20 81l2.2-5.2h11.6l2.2 5.2z M20 81v11h16v-11 M25.4 92v-6h5.2v6\" fill=\"none\" stroke=\"#2F6BFF\" stroke-width=\"1.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"12\" y=\"118\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0B1F33\">Sua loja</text><text x=\"12\" y=\"128\" font-size=\"6.2\" font-weight=\"400\" fill=\"#48607A\">Loja de roupas</text><rect x=\"12\" y=\"134\" width=\"44\" height=\"12\" rx=\"6\" fill=\"#DDF5E7\"/><text x=\"34\" y=\"142.3\" font-size=\"5.4\" font-weight=\"600\" fill=\"#0B6B3A\" text-anchor=\"middle\">Aberto agora</text><line x1=\"10\" y1=\"156\" x2=\"110\" y2=\"156\" stroke=\"#DDE5EE\" stroke-width=\"1\"/><rect x=\"12\" y=\"166\" width=\"96\" height=\"6\" rx=\"3\" fill=\"#DDE5EE\"/><rect x=\"12\" y=\"178\" width=\"70\" height=\"6\" rx=\"3\" fill=\"#DDE5EE\"/><rect x=\"12\" y=\"206\" width=\"96\" height=\"22\" rx=\"11\" fill=\"#128C4B\"/><text x=\"60\" y=\"220\" font-size=\"6.4\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">Enviar mensagem</text></g><rect x=\"45\" y=\"8\" width=\"30\" height=\"5\" rx=\"2.5\" fill=\"#0B1F33\"/></svg>", "preco": "R$ 80", "bonus": false}, {"cod": "WA-07", "titulo": "O catálogo dos seus produtos", "simples": "Os seus produtos dentro do WhatsApp, com foto, nome e preço.", "muda": "O cliente escolhe sozinho, sem você mandar lista de preço.", "junto": "", "art": "<svg class=\"tel\" viewBox=\"0 0 120 240\" role=\"img\" aria-label=\"O catálogo como o cliente vê, com foto, nome e preço.\"><defs><clipPath id=\"c07-@@\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"232\" rx=\"14\"/></clipPath></defs><rect width=\"120\" height=\"240\" rx=\"18\" fill=\"#0B1F33\"/><rect x=\"4\" y=\"4\" width=\"112\" height=\"232\" rx=\"14\" fill=\"#fff\"/><g clip-path=\"url(#c07-@@)\"><rect x=\"4\" y=\"4\" width=\"112\" height=\"34\" fill=\"#128C4B\"/><path d=\"M20 20l-5 4 5 4\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"28\" y=\"28\" font-size=\"7.5\" font-weight=\"700\" fill=\"#fff\">Catálogo</text><path d=\"M97 19h3l2 8h8l1.5-6h-12\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"103\" cy=\"30\" r=\"1.3\" fill=\"#fff\"/><circle cx=\"109\" cy=\"30\" r=\"1.3\" fill=\"#fff\"/><rect x=\"8\" y=\"44\" width=\"50\" height=\"72\" rx=\"6\" fill=\"#F3F6FB\" stroke=\"#DDE5EE\"/><rect x=\"11\" y=\"47\" width=\"44\" height=\"40\" rx=\"4\" fill=\"#E6EEFF\"/><circle cx=\"33\" cy=\"67\" r=\"9\" fill=\"#2F6BFF\"/><text x=\"13\" y=\"98\" font-size=\"6\" font-weight=\"700\" fill=\"#0B1F33\" text-anchor=\"start\">Produto 1</text><text x=\"13\" y=\"108\" font-size=\"6\" font-weight=\"400\" fill=\"#48607A\" text-anchor=\"start\">R$ 25,00</text><rect x=\"62\" y=\"44\" width=\"50\" height=\"72\" rx=\"6\" fill=\"#F3F6FB\" stroke=\"#DDE5EE\"/><rect x=\"65\" y=\"47\" width=\"44\" height=\"40\" rx=\"4\" fill=\"#E6EEFF\"/><path d=\"M78 75l9-16 9 16z\" fill=\"#5B93FF\"/><text x=\"67\" y=\"98\" font-size=\"6\" font-weight=\"700\" fill=\"#0B1F33\" text-anchor=\"start\">Produto 2</text><text x=\"67\" y=\"108\" font-size=\"6\" font-weight=\"400\" fill=\"#48607A\" text-anchor=\"start\">R$ 40,00</text><rect x=\"8\" y=\"122\" width=\"50\" height=\"72\" rx=\"6\" fill=\"#F3F6FB\" stroke=\"#DDE5EE\"/><rect x=\"11\" y=\"125\" width=\"44\" height=\"40\" rx=\"4\" fill=\"#E6EEFF\"/><rect x=\"25\" y=\"137\" width=\"16\" height=\"16\" rx=\"3\" fill=\"#0B1F33\"/><text x=\"13\" y=\"176\" font-size=\"6\" font-weight=\"700\" fill=\"#0B1F33\" text-anchor=\"start\">Produto 3</text><text x=\"13\" y=\"186\" font-size=\"6\" font-weight=\"400\" fill=\"#48607A\" text-anchor=\"start\">R$ 18,00</text><rect x=\"62\" y=\"122\" width=\"50\" height=\"72\" rx=\"6\" fill=\"#F3F6FB\" stroke=\"#DDE5EE\"/><rect x=\"65\" y=\"125\" width=\"44\" height=\"40\" rx=\"4\" fill=\"#E6EEFF\"/><path d=\"M87 136l9 9-9 9-9-9z\" fill=\"#F2B84B\"/><text x=\"67\" y=\"176\" font-size=\"6\" font-weight=\"700\" fill=\"#0B1F33\" text-anchor=\"start\">Serviço 4</text><text x=\"67\" y=\"186\" font-size=\"6\" font-weight=\"400\" fill=\"#48607A\" text-anchor=\"start\">R$ 60,00</text><rect x=\"12\" y=\"206\" width=\"96\" height=\"22\" rx=\"11\" fill=\"#128C4B\"/><text x=\"60\" y=\"220\" font-size=\"6.4\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">Enviar mensagem</text></g><rect x=\"45\" y=\"8\" width=\"30\" height=\"5\" rx=\"2.5\" fill=\"#0B1F33\"/></svg>", "preco": "R$ 120", "bonus": false}], "dicas": [{"cod": "D-01", "titulo": "Como ter o WhatsApp Business", "passos": ["Baixe o WhatsApp Business na loja de aplicativos do seu celular. É grátis.", "Abra e entre com o número do seu negócio.", "Ele fica no lugar do WhatsApp comum nesse número, e as suas conversas vêm junto."], "nota": "Quer continuar com um WhatsApp pessoal? Aí precisa de outro número."}, {"cod": "D-02", "titulo": "Respostas prontas para o que se repete", "passos": ["No WhatsApp Business, abra Ferramentas comerciais e toque em Respostas rápidas.", "Escreva a resposta e dê um atalho para ela, como /preco.", "Na conversa, digite / e escolha a resposta."], "nota": ""}, {"cod": "D-03", "titulo": "Proteger o seu número contra golpe", "passos": ["No WhatsApp, abra Configurações, depois Conta, depois Confirmação em duas etapas.", "Crie uma senha de 6 números, só sua.", "Nunca passe para ninguém o código que chega por SMS."], "nota": ""}, {"cod": "D-04", "titulo": "Trocar de número sem perder os clientes", "passos": ["Com o chip novo no celular, abra Configurações, depois Conta, e toque na opção de mudar o número.", "Digite o número antigo e o novo.", "As conversas ficam, e você escolhe se quer avisar os seus contatos."], "nota": ""}, {"cod": "D-05", "titulo": "Trocar de celular sem perder as conversas", "passos": ["No celular antigo, abra Configurações, depois Conversas, depois Backup de conversas, e faça o backup.", "No celular novo, instale o WhatsApp e entre com o mesmo número.", "Quando ele perguntar, toque em Restaurar."], "nota": "De Android para iPhone, ou o contrário, o caminho é outro."}, {"cod": "D-06", "titulo": "Por que ter uma página na internet", "solto": true, "passos": ["Vídeo tem que ser curto. Na página cabe explicar direito o que você faz e o que você vende.", "É um link só: o cliente toca e chega na sua empresa.", "É a sua empresa digital, aberta o dia todo."], "nota": "", "cta": "Quer a sua?", "pede": "quero saber mais"}]}</script>
@@ -233,36 +252,52 @@ const por = Object.fromEntries(D.itens.map(i => [i.cod, i]));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const CHK = '<svg class="ok" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.4l2.4 2.4 4.6-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const VENDA = D.itens.filter(i => !i.bonus);
-const SOMA = VENDA.reduce((t, i) => t + Number(i.preco.replace(/\D/g, '')), 0);
 const reais = v => 'R$ ' + v.toFixed(2).replace('.', ',').replace(',00', '');
-const COM5 = reais(SOMA * 0.95);
 let sel = [];
 try { const s = JSON.parse(localStorage.getItem(CHAVE) || '[]'); if (Array.isArray(s)) sel = s.filter(c => por[c] && !por[c].bonus); } catch (e) {}
 
-/* ---------- cesta ---------- */
-const falta = n => (n === 1 ? 'falta 1' : 'faltam ' + n);
-function faixa(n) {
-  if (n >= VENDA.length) return ['Pacote completo: ' + COM5, '5% de desconto e o perfil de bônus'];
-  return [falta(VENDA.length - n) + ' para o bônus e os 5%'];
+/* ---------- carrinho ---------- */
+const ZAP = document.querySelector('.rodape .zap svg').outerHTML;
+const val = i => Number(i.preco.replace(/\D/g, ''));
+function conta() {
+  const ord = VENDA.filter(i => sel.includes(i.cod)), sub = ord.reduce((t, i) => t + val(i), 0), cheio = ord.length === VENDA.length;
+  return { ord, fora: VENDA.filter(i => !sel.includes(i.cod)), sub, cheio, total: cheio ? sub * 0.95 : sub };
+}
+const quanto = n => (n === 1 ? 'falta 1' : 'faltam ' + n);
+function pedido() {
+  const { ord, cheio, total } = conta();
+  const msg = 'Oi, Elton. Fechei este pedido no site da Via Future:\n\n'
+    + ord.map((i, k) => (k + 1) + '. ' + i.titulo + ' (' + i.preco + ')').join('\n')
+    + (cheio ? '\n\nPacote completo, com 5% de desconto: ' + reais(total) + '\nBônus: o perfil arrumado' : '\n\nTotal: ' + reais(total))
+    + '\n\nMeu negócio é: \nPrefiro: in person ou remote';
+  return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
 }
 function pinta() {
-  const ord = D.itens.filter(i => sel.includes(i.cod));
+  const { ord, fora, cheio, total } = conta(), n = ord.length;
   document.querySelectorAll('[data-cod]').forEach(e => e.classList.toggle('on', sel.includes(e.dataset.cod)));
-  const q = document.querySelector('.quero'); if (q) q.setAttribute('aria-pressed', sel.includes(q.dataset.q));
-  const n = ord.length;
   $('barra').classList.toggle('sim', n > 0);
   if (n) {
-    $('qtd').textContent = n + (n === 1 ? ' escolhido' : ' escolhidos');
-    $('faixa').innerHTML = faixa(n).map(x => '<span>' + esc(x) + '</span>').join('');
-    const msg = 'Oi, Elton. Montei este pedido no site da Via Future:\n\n' + ord.map((c, i) => (i + 1) + '. ' + c.titulo + (c.preco.startsWith('R$') ? ' (' + c.preco + ')' : '')).join('\n') + (n === VENDA.length ? '\n\nPacote completo: ' + COM5 + ', com 5% de desconto, e o perfil arrumado de bônus.' : '') + '\n\nMeu negócio é: \nPrefiro: in person ou remote';
-    $('pedir-zap').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+    $('qtd').textContent = n + ' no carrinho · ' + reais(total);
+    $('faixa').innerHTML = '<span>' + (cheio ? '5% de desconto e o perfil de bônus' : quanto(fora.length) + ' para o bônus e os 5%') + '</span>';
   }
   try { localStorage.setItem(CHAVE, JSON.stringify(sel)); } catch (e) {}
 }
-const alterna = c => { sel = sel.includes(c) ? sel.filter(x => x !== c) : [...sel, c]; pinta(); };
+const poe = c => { if (por[c] && !sel.includes(c)) sel = [...sel, c]; pinta(); };
+const tira = c => { sel = sel.filter(x => x !== c); pinta(); };
+function carrinho() {
+  const { ord, fora, sub, cheio, total } = conta();
+  corpo.innerHTML = '<h2 id="j-titulo" tabindex="-1" style="margin-top:44px">Seu carrinho</h2>' + (ord.length ?
+    `<ul class="carr-l">${ord.map(i => `<li><b>${esc(i.titulo)}</b><span class="v">${esc(i.preco)}</span><button type="button" class="tira" data-tira="${i.cod}" aria-label="Tirar do carrinho: ${esc(i.titulo)}">Tirar</button></li>`).join('')}${cheio ? '<li class="brinde"><b>O seu perfil arrumado</b><span class="v">Bônus</span></li>' : ''}</ul>
+     ${cheio ? '' : `<div class="bonus"><b>Bônus</b>${fora.length === 1 ? 'Falta só um' : 'Faltam ' + fora.length} para ganhar 5% de desconto e o seu perfil arrumado.<div class="mais">${fora.map(i => `<button type="button" data-poe="${i.cod}" aria-label="Colocar no carrinho: ${esc(i.titulo)}, ${esc(i.preco)}">+ ${esc(i.titulo)} · ${esc(i.preco).replace(' ', '&nbsp;')}</button>`).join('')}</div></div>`}
+     <div class="conta">${cheio ? `<div><span>Os três serviços</span><span>${reais(sub)}</span></div><div class="menos"><span>Desconto de 5%</span><span>− ${reais(sub - total)}</span></div>` : ''}<div class="tot"><span>Total</span><span>${reais(total)}</span></div></div>
+     <a class="zap fecha" href="${pedido()}" target="_blank" rel="noopener" aria-label="Fechar o pedido pelo WhatsApp. Abre o WhatsApp com o seu pedido escrito.">${ZAP}Fechar o pedido pelo WhatsApp</a>
+     <p class="nota">O pedido vai escrito para o meu WhatsApp. O pagamento é por Pix, depois que a gente combinar.</p>
+     <button type="button" class="link" data-fecha>Continuar escolhendo</button>`
+    : `<p class="simples">O seu carrinho está vazio.</p><button type="button" class="quero" data-fecha>Ver os serviços</button>`);
+}
 
 /* ---------- janela ---------- */
-const dlg = $('janela'), corpo = $('j-corpo');
+const dlg = $('janela'), corpo = $('j-corpo'), LUGARES = ['duvidas', 'carrinho'];
 let uid = 0, opener = null;
 function conteudo(c) {
   const i = por[c];
@@ -273,8 +308,10 @@ function conteudo(c) {
      <p class="simples">${esc(i.simples)}</p><p class="pr">${esc(i.preco)}</p>
      <h3>O que muda para você</h3><p>${esc(i.muda)}</p>
      ${i.junto ? '<p class="junto"><b>Vai junto:</b> ' + esc(i.junto) + '</p>' : ''}
-     <button type="button" class="quero" data-q="${c}" aria-pressed="${sel.includes(c)}" aria-label="Quero este: ${esc(i.titulo)}">${CHK}<span>Quero este</span></button>
-     <p class="bonus"><b>Bônus</b>Leve os três e ganhe 5% de desconto e o seu perfil arrumado.</p>`;
+     ${sel.includes(c)
+       ? `<p class="nocarr">${CHK}Está no carrinho</p><button type="button" class="quero" data-abre="carrinho" data-foco>Ver o carrinho</button><button type="button" class="link" data-tira="${c}">Tirar do carrinho</button>`
+       : `<button type="button" class="quero" data-poe="${c}" data-foco aria-label="Colocar no carrinho: ${esc(i.titulo)}, ${esc(i.preco)}">Colocar no carrinho</button>`}
+     <p class="bonus"><b>Bônus</b>${conta().cheio ? 'Você fechou os três: 5% de desconto e o seu perfil arrumado.' : 'Leve os três e ganhe 5% de desconto e o seu perfil arrumado.'}</p>`;
 }
 function dica(c) {
   const i = D.dicas.find(x => x.cod === c);
@@ -285,18 +322,21 @@ function dica(c) {
      <p class="socorro">${i.cta || 'Não deu certo?'} <a href="https://wa.me/${WA}?text=${encodeURIComponent('Oi, Elton. Vi a dica "' + i.titulo + '" no site da Via Future e ' + (i.pede || 'preciso de ajuda') + '.')}" target="_blank" rel="noopener">Me chama no WhatsApp.</a></p>`;
 }
 const DUV = `<h2 id="j-titulo" tabindex="-1" style="margin-top:44px">Dúvidas</h2>
- <div class="duv"><h3>Quanto custa?</h3><p>A primeira conversa é de graça. Nela eu entendo o seu negócio e digo o preço, combinado por escrito antes de começar.</p></div>
+ <div class="duv"><h3>Quanto custa?</h3><p>O preço está em cada serviço. A primeira conversa é de graça, e tudo fica combinado por escrito antes de começar.</p></div>
  <div class="duv"><h3>Posso perder as minhas conversas?</h3><p>Antes de mexer, eu faço a cópia de segurança das suas conversas e confiro com você o que veio.</p></div>
  <div class="duv"><h3>Preciso entender de tecnologia?</h3><p>Não. <em>In person</em>, eu faço junto com você. <em>Remote</em>, eu guio pelo celular, um passo por vez.</p></div>`;
+let vista = null;
+function mostra(c) { vista = c; if (c === 'duvidas') corpo.innerHTML = DUV; else if (c === 'carrinho') carrinho(); else conteudo(c); }
+function refaz() { mostra(vista); const f = corpo.querySelector('[data-foco]') || $('j-titulo'); if (f) f.focus(); }
 function abre(c) {
-  if (c === 'duvidas') corpo.innerHTML = DUV; else conteudo(c);
+  mostra(c);
   if (!dlg.open) { opener = document.activeElement; dlg.showModal(); document.documentElement.classList.add('travado'); }
   corpo.scrollTop = 0;
   $('j-fechar').focus();
 }
 dlg.addEventListener('close', () => {
   document.documentElement.classList.remove('travado'); pinta();
-  if (location.hash === '#duvidas') try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+  if (LUGARES.includes(location.hash.slice(1))) try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
   const o = opener && opener.isConnected && opener !== document.body ? opener : $('vfm-botao');
   if (o) o.focus({ preventScroll: true });
 });
@@ -310,15 +350,19 @@ dlg.addEventListener('keydown', e => {
 dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
 $('j-fechar').onclick = () => dlg.close();
 corpo.addEventListener('click', e => {
-  const q = e.target.closest('.quero'); if (q) return alterna(q.dataset.q);
-  const v = e.target.closest('[data-abre]'); if (v) abre(v.dataset.abre);
+  const t = e.target.closest('[data-poe],[data-tira],[data-fecha],[data-abre]'); if (!t) return;
+  if ('fecha' in t.dataset) return dlg.close();
+  if (t.dataset.poe) { poe(t.dataset.poe); return refaz(); }
+  if (t.dataset.tira) { tira(t.dataset.tira); return refaz(); }
+  abre(t.dataset.abre);
 });
 
 /* ---------- o lugar "Dúvidas" do menu do site (menu.js) ---------- */
 /* Pelo menu, nesta página: a janela abre direto, sem mexer no endereço nem no histórico do navegador.
-   Chegando de outra página, com #duvidas no endereço: a janela abre, e fechar limpa o endereço. */
+   Chegando de outra página, com #duvidas ou #carrinho no endereço: a janela abre, e fechar limpa o endereço. */
 document.addEventListener('vfm-lugar', e => { if (e.detail === 'duvidas') { e.preventDefault(); abre('duvidas'); } });
-const pelaAncora = () => { if (location.hash === '#duvidas') abre('duvidas'); };
+const pelaAncora = () => { const h = location.hash.slice(1); if (LUGARES.includes(h)) abre(h); };
+$('ver-carr').onclick = () => abre('carrinho');
 addEventListener('hashchange', pelaAncora);
 document.querySelector('.conteudo').addEventListener('click', e => { const r = e.target.closest('[data-abre]'); if (r) abre(r.dataset.abre); });
 pinta();
