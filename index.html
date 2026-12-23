@@ -106,14 +106,31 @@ h2::before{content:"";position:absolute;left:calc(var(--vx) - var(--rec) - 13px)
 .tela{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:34px;aspect-ratio:1/2;background:#F7E6BE}
 .tela::-webkit-scrollbar{display:none}
 .tela img{flex:none;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
-.passar{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:26px}
+.selo{margin-bottom:14px;text-align:center;font-size:14px;font-weight:700;letter-spacing:.02em;color:#1F4FCC}
+.passar{display:flex;align-items:center;justify-content:center;gap:8px;min-height:61px;margin-top:26px}
 .passar button{width:48px;height:48px;border:0;border-radius:14px;background:var(--azul);color:#fff;font:700 20px/1 Sora,sans-serif;cursor:pointer}
 .passar button:disabled{opacity:.35}
-.passar output{width:204px;text-align:center;font-size:15px;font-weight:600;line-height:1.35}
+@media(max-width:359px){.passar{gap:6px}.passar button{min-width:44px}}
+.passar output{width:204px;text-align:center;text-wrap:balance;font-size:15px;font-weight:600;line-height:1.35}
+@media(max-width:307px){.passar{flex-wrap:wrap;gap:8px 16px}.passar output{order:1;width:100%;min-height:2.7em}}
+@media(max-width:271px){.passar output{min-height:4.05em}}
+@media(max-width:207px){.passar output{min-height:5.4em}}
+@media(min-width:308px){.passar output{display:grid;align-content:center}}
+.real{display:flex;align-items:center;gap:10px;width:min(260px,100%);width:fit-content;min-width:min(260px,100%);max-width:100%;min-height:56px;margin:22px 0 0;padding:7px 12px 8px 14px;border:1.5px solid var(--azul);border-radius:15px;background:#fff;color:#0B1F33;line-height:1.3;text-decoration:none}
+.real:active{transform:translateY(2px)}
+.real span{flex:1;min-width:0}
+.real em{display:block;font-style:normal;font-size:14px;font-weight:700;color:#1F4FCC}
+.real b{display:block;font-size:16px;font-weight:700}
+.real small{display:block;font-size:14px;font-weight:500;overflow-wrap:anywhere}
+.real svg{flex:none;width:22px;height:22px;color:#1F4FCC}
+@media(max-width:307px){.real svg{display:none}}
+@media(max-width:275px){.real{padding-inline:5px}}
+.texto>.fica{margin-top:12px;font-size:14px;font-weight:500;line-height:1.5;text-wrap:balance}
 .fatos{display:grid;gap:14px}
 .fatos div{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:baseline}
 .fatos dt{font-size:25px;font-weight:700;line-height:1.1;letter-spacing:-.02em;color:var(--azul)}
 .fatos dd{font-size:16px;line-height:1.45}
+@media(max-width:307px){.fatos div{grid-template-columns:1fr;gap:2px}}
 @media(min-width:860px){.fatos div{grid-template-columns:150px 1fr}.fatos dt{font-size:32px}}
 </style>
 <section class="branco" id="site"><div class="miolo par">
@@ -122,23 +139,28 @@ h2::before{content:"";position:absolute;left:calc(var(--vx) - var(--rec) - 13px)
   <p>Eu faço o site, cadastro no Google e deixo o Instagram, o Facebook e o WhatsApp levando para o mesmo lugar: a sua conversa.</p>
  </div>
  <figure class="mostra">
+  <figcaption class="selo">Site que eu fiz, no ar</figcaption>
   <div class="fone"><div class="tela" id="tela" tabindex="0" role="group" aria-label="Quatro telas do site do Cânion do Jatobá">
    <img src="img/canion-1-capa.jpg" width="600" height="1200" alt="Capa do site, com a foto real da Cachoeira do Jatobá">
    <img src="img/canion-2-passeios.jpg" width="600" height="1200" loading="lazy" alt="Lista de passeios, cada um com desenho, distância e dificuldade">
    <img src="img/canion-3-roteiro.jpg" width="600" height="1200" loading="lazy" alt="Monte seu roteiro: dois passeios marcados na lista">
    <img src="img/canion-4-whatsapp.jpg" width="600" height="1200" loading="lazy" alt="O resumo do roteiro e o botão Enviar no WhatsApp">
   </div></div>
-  <div class="passar"><button type="button" id="volta" aria-label="Tela anterior">‹</button><output id="qual">A capa, com foto real</output><button type="button" id="vai" aria-label="Próxima tela">›</button></div>
+  <div class="passar"><button type="button" id="volta" aria-label="Tela anterior">‹</button><output id="qual">1 de 4 · A capa, com foto real</output><button type="button" id="vai" aria-label="Próxima tela">›</button></div>
  </figure>
  <div class="texto">
-  <p>Este está no ar: Cânion do Jatobá, passeios e pousada em Vila Bela, no Mato Grosso. Abra no seu celular, troque a língua e monte um roteiro.</p>
+  <p>Cânion do Jatobá, passeios e pousada em Vila Bela, no Mato Grosso. Os preços das telas são do Cânion.</p>
+  <p>O seu site é sob medida, seja loja, barbearia ou restaurante: foto de verdade, o que você vende e o cliente chamando no seu WhatsApp.</p>
   <dl class="fatos">
    <div><dt>6 dias</dt><dd>da primeira conversa à primeira versão no ar</dd></div>
    <div><dt>1 dia</dt><dd>depois, o site já aparecia no Google</dd></div>
-   <div><dt>3 línguas</dt><dd>português, inglês e espanhol</dd></div>
+   <div><dt>3 línguas</dt><dd>português, inglês e espanhol, para quem vem de fora</dd></div>
   </dl>
+  <p class="nota">O prazo do seu site vem com o orçamento.</p>
   <p><a class="zap" href="https://wa.me/5591985372956?text=Oi%2C%20Elton.%20Vi%20o%20site%20do%20C%C3%A2nion%20do%20Jatob%C3%A1%20e%20quero%20um%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>Quero um site assim</a></p>
-  <p><a class="abrir" href="https://caniondojatoba.com.br" target="_blank" rel="noopener">Abrir o site do Cânion do Jatobá</a></p>
+  <p class="nota">Primeiro eu ouço como o seu negócio trabalha. A primeira conversa é sem compromisso.</p>
+  <a class="real" href="https://caniondojatoba.com.br" target="_blank" rel="noopener" aria-describedby="fica"><span><em>Parceiro da Via Future</em><b>Abrir o site do Cânion</b><small>caniondojatoba<wbr>.com.br</small></span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M8.5 7H17v8.5"/></svg></a>
+  <p class="fica" id="fica">Depois é só voltar aqui.</p>
  </div>
 </div></section>
 
@@ -445,7 +467,7 @@ new ResizeObserver(desenha).observe(casa);
 document.fonts?.ready.then(desenha);
 
 /* As telas do Cânion dentro do celular */
-const tela = $('tela'), nomes = ['A capa, com foto real', 'Cada passeio com a sua página', 'O turista monta o roteiro', 'E manda pronto no WhatsApp'];
+const tela = $('tela'), nomes = ['1 de 4 · A capa, com foto real', '2 de 4 · Cada passeio, com o preço', '3 de 4 · O turista marca os passeios que quer', '4 de 4 · Vê o total estimado e manda no WhatsApp'];
 const qualTela = () => Math.round(tela.scrollLeft / tela.clientWidth);
 const mostra = () => { const i = qualTela(); $('qual').textContent = nomes[i]; $('volta').disabled = i === 0; $('vai').disabled = i === 3; };
 const passa = d => tela.scrollTo({ left: (qualTela() + d) * tela.clientWidth, behavior: calmo ? 'auto' : 'smooth' });
@@ -453,6 +475,21 @@ tela.addEventListener('scroll', mostra, { passive: true });
 $('vai').onclick = () => passa(1); $('volta').onclick = () => passa(-1);
 tela.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); passa(e.key === 'ArrowRight' ? 1 : -1); } });
 mostra();
+/* A legenda mais comprida define a altura da faixa das setas: a página não pula ao passar as telas, nem com a letra do aparelho aumentada */
+const reserva = () => {
+  const o = $('qual'), w = o.getBoundingClientRect().width;
+  if (!w) return;
+  const c = o.cloneNode();
+  c.removeAttribute('id');
+  Object.assign(c.style, { position: 'absolute', visibility: 'hidden', minHeight: '0', width: w + 'px' });
+  o.after(c);
+  let h = 0;
+  for (const n of nomes) { c.textContent = n; h = Math.max(h, c.getBoundingClientRect().height); }
+  c.remove();
+  o.style.minHeight = Math.ceil(h) + 'px';
+};
+new ResizeObserver(() => requestAnimationFrame(reserva)).observe(document.body);
+document.fonts?.ready.then(reserva);
 
 /* O vídeo: um botão grande no lugar do play pequeno */
 const filme = $('filme');
@@ -501,7 +538,7 @@ if (/(^|\.)viafuture\.com\.br$/.test(location.hostname)) $('mande').hidden = fal
 
 /* O botão que acompanha no celular: some quando o outro botão já está na tela */
 const perto = new Set(), olha = new IntersectionObserver(l => { l.forEach(e => e.isIntersecting ? perto.add(e.target) : perto.delete(e.target)); $('fixo').classList.toggle('sim', !perto.size && scrollY > 300); });
-document.querySelectorAll('.zap:not(.fixo)').forEach(e => olha.observe(e));
+document.querySelectorAll('.zap:not(.fixo), #site').forEach(e => olha.observe(e));
 }
 </script>
 </body>
